@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Yellow Leaf (Top-Left) -->
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M 54,54 L 27,54 A 13.5,13.5 0 0,1 54,54 Z" />
+
+    <!-- Red Leaf (Top-Right) -->
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M 54,54 L 54,27 A 13.5,13.5 0 0,1 54,54 Z" />
+
+    <!-- Blue Leaf (Bottom-Right) -->
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M 54,54 L 81,54 A 13.5,13.5 0 0,1 54,54 Z" />
+
+    <!-- Green Leaf (Bottom-Left) -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M 54,54 L 54,81 A 13.5,13.5 0 0,1 54,54 Z" />
+
+</vector>

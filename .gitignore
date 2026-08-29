@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+/.idea/
+.kotlin/
+.vscode/
+
+# Build artifacts
+/build
+build/
+app/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# OS-specific
+.DS_Store
+Thumbs.db
